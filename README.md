@@ -1,4 +1,4 @@
-# MWS
+# Management & Web Solutions
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,13 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-MWS (Management & Web Solutions) provides fast WordPress hosting, managed VPS servers in Israel and Europe, and reseller hosting solutions. They offer AI integration with Claude, Cursor, Grok, or ChatGPT directly on sites and servers, supporting Hebrew 24/7. The company focuses on reliable web infrastructure and AI-powered tools for agencies and developers.
+MWS (Management & Web Solutions) is an Israeli company offering fast WordPress hosting, managed VPS servers across Israel and Europe, and reseller hosting solutions for agencies. Their platform integrates AI services such as Claude, Cursor, Grok, and ChatGPT directly into websites and servers, providing Hebrew‑language support 24/7. MWS emphasizes reliable web infrastructure, automated backups, and AI‑powered tools to help developers and agencies build and scale web applications efficiently.
 
 **Areas:** Company · Hosting · VPS · WordPress · AI
 
-## MWS on APIs.io
+## Management & Web Solutions on APIs.io
 
-Everything profiled for MWS is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mws-co-il/](https://apis.io/providers/mws-co-il/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Management & Web Solutions is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mws-co-il/](https://apis.io/providers/mws-co-il/)** — or go straight to one of the APIs or properties below.
 
 ## Where to find this API
 
@@ -86,7 +86,7 @@ Not yet rated. See [apis.io/providers/mws-co-il/](https://apis.io/providers/mws-
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for MWS: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Management & Web Solutions: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
