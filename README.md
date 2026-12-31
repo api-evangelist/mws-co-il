@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-MWS (Management & Web Solutions) is an Israeli company offering fast WordPress hosting, managed VPS servers across Israel and Europe, and reseller hosting solutions for agencies. Their platform integrates AI services such as Claude, Cursor, Grok, and ChatGPT directly into websites and servers, providing Hebrew‑language support 24/7. MWS emphasizes reliable web infrastructure, automated backups, and AI‑powered tools to help developers and agencies build and scale web applications efficiently.
+MWS (Management & Web Solutions) is an Israeli company providing fast WordPress hosting, managed VPS servers in Israel and Europe, and reseller hosting for agencies. Their platform integrates AI services like Claude, Cursor, Grok, and ChatGPT directly into websites and servers, offering Hebrew‑language support 24/7. MWS focuses on reliable web infrastructure, automated backups, and AI‑powered tools to help developers and agencies build and scale web applications efficiently. The company also offers domain registration, SSL certificates, and a range of developer tools, emphasizing security, performance, and customer support.
 
 **Areas:** Company · Hosting · VPS · WordPress · AI
 
@@ -72,15 +72,134 @@ MWS (Management & Web Solutions) is an Israeli company offering fast WordPress h
 
 Everything profiled for Management & Web Solutions is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mws-co-il/](https://apis.io/providers/mws-co-il/)** — or go straight to one of the APIs or properties below.
 
+### APIs (3)
+
+- [Management & Web Solutions Ask API](https://apis.io/apis/mws-co-il/mws-co-il-ask-api/) — The Ask API from Management & Web Solutions, for ask.
+- [Management & Web Solutions Jobs API](https://apis.io/apis/mws-co-il/mws-co-il-jobs-api/) — The Jobs API from Management & Web Solutions, for jobs.
+- [Management & Web Solutions Plans API](https://apis.io/apis/mws-co-il/mws-co-il-plans-api/) — The Plans API from Management & Web Solutions, for plans.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Management & Web Solutions Agentic Access](https://apis.io/agentic-access/mws-co-il/mws-co-il-agentic-access/)
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [AskRequest](https://apis.io/schemas/mws-co-il/mws-co-il-ask-request/)
+- [AskResponse](https://apis.io/schemas/mws-co-il/mws-co-il-ask-response/)
+- [Job](https://apis.io/schemas/mws-co-il/mws-co-il-job/)
+- [PlanList](https://apis.io/schemas/mws-co-il/mws-co-il-plan-list/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Mws Co Il Context](https://apis.io/jsonld/mws-co-il/mws-co-il-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Management & Web Solutions API Rules](https://apis.io/rules/mws-co-il/mws-co-il-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Management & Web Solutions Authentication](https://apis.io/security/mws-co-il/mws-co-il-authentication/)
+- [Management & Web Solutions Domain Security](https://apis.io/security/mws-co-il/mws-co-il-domain-security/)
+- [Management & Web Solutions Vulnerability Disclosure](https://apis.io/security/mws-co-il/mws-co-il-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Management & Web Solutions Scopes](https://apis.io/scopes/mws-co-il/mws-co-il-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Management & Web Solutions Plans Pricing](https://apis.io/plans/mws-co-il/mws-co-il-plans-pricing/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://mws.co.il/)
+- [Documentation](https://app.mws.co.il/docs)
+- [Getting started](https://app.mws.co.il/docs/getting-started)
+- [API reference](https://mws.co.il/developers/)
+- [Pricing](https://mws.co.il/pricing/)
+- [Changelog](https://github.com/rustdesk/rustdesk/releases/download/1.2.3/rustdesk-1.2.3-x86_64.exe)
+- [Terms of service](https://mws.co.il/terms/)
+- [Privacy policy](https://mws.co.il/privacy/)
+- [Status](https://mws.co.il/status)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/mws-co-il/](https://apis.io/providers/mws-co-il/).
+**Kin Score 61.6** — strong · rubric 0.46.0 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 63.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 38.1 |
+| Developer ergonomics | 39.5 |
+| Access clarity | 59.1 |
+
+**Agent readiness 65.1** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | deployed |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 36.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/mws-co-il/](https://apis.io/providers/mws-co-il/).
 
 ## How this profile is made
 
